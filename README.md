@@ -1,6 +1,6 @@
 <div align="right"><sub><b>EN</b> · <a href="./profile/README.ru.md">Русская версия</a></sub></div>
 
-![ENUM CRM — flagship platform. The CRM revolution is almost here. 20 backend modules, 4 installable add-ons, 3 client platforms. What is already built: 8 items on the core, sales and money, security, notifications, modules, owner panel, Web/PWA/Electron and the stack.](./profile/assets/enum-flagship-en.png)
+![ENUM CRM — flagship platform. The CRM revolution is almost here. 20 backend modules, 4 installable add-ons, 3 client platforms. What is already built: 8 items on the core, sales and money, security, notifications, modules, owner panel, Web/PWA/Electron and the stack.](./profile/assets/enum-flagship-en-v2.png)
 
 <details>
 <summary><b>Text version of the block</b></summary>
