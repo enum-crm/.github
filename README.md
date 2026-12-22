@@ -1,35 +1,35 @@
-<div align="right"><sub><b>RU</b> · <a href="./profile/README.en.md">Read in English</a></sub></div>
+<div align="right"><sub><b>EN</b> · <a href="./profile/README.ru.md">Русская версия</a></sub></div>
 
-![ENUM CRM — флагманская платформа. Революция в CRM уже на пороге. 20 модулей backend, 4 подключаемых модуля, 3 клиентские платформы. Что уже сделано: 8 пунктов о ядре, продажах и финансах, безопасности, уведомлениях, модулях, панели владельца, Web/PWA/Electron и стеке.](./profile/assets/enum-flagship-ru.png)
+![ENUM CRM — flagship platform. The CRM revolution is almost here. 20 backend modules, 4 installable add-ons, 3 client platforms. What is already built: 8 items on the core, sales and money, security, notifications, modules, owner panel, Web/PWA/Electron and the stack.](./profile/assets/enum-flagship-en.png)
 
 <details>
-<summary><b>Текстовая версия блока</b></summary>
+<summary><b>Text version of the block</b></summary>
 
-### ENUM CRM — флагманская платформа
+### ENUM CRM — flagship platform
 
-**Флагманский продукт** · **В активной разработке** · **Приоритетный проект**
+**Flagship product** · **In active development** · **Priority project**
 
-> Революция в CRM уже на пороге. ENUM — наш приоритетный продукт и ставка на будущее, в котором бизнес-софт перестаёт быть сложным. Скоро всё изменится: меньше настроек, меньше трения, больше ясности. Управлять клиентами, продажами, командой и финансами станет так просто, как никогда прежде. Мы строим ENUM именно для этого.
+> The CRM revolution is almost here. ENUM is our flagship product and our bet on a future where business software stops being complicated. Soon everything changes: fewer settings, less friction, more clarity. Running clients, sales, teams and finances will become simpler than it has ever been. We are building ENUM for exactly that.
 
-ENUM — самодостаточная CRM-платформа для малого и среднего бизнеса: единое окно для клиентов, продаж, финансов, сотрудников и филиалов. Работает как веб-приложение, PWA и портативное desktop-приложение для Windows, ставится на собственный сервер, а владелец управляет компаниями и лицензиями из отдельной панели.
+ENUM is a self-contained CRM platform for small and midsize businesses: one workspace for clients, sales, finances, staff and branches. It runs as a web app, PWA and portable Windows desktop app, deploys to your own server, and gives the owner a separate panel for companies and licenses.
 
 | **20** | **4** | **3** |
 | :---: | :---: | :---: |
-| Модулей backend | Подключаемых модуля | Клиентские платформы |
+| Backend modules | Installable add-ons | Client platforms |
 
-**Стек:** `NestJS` · `PostgreSQL` · `Prisma` · `React 19` · `TypeScript` · `Electron` · `PWA` · `Docker`
+**Stack:** `NestJS` · `PostgreSQL` · `Prisma` · `React 19` · `TypeScript` · `Electron` · `PWA` · `Docker`
 
-#### Что уже сделано
+#### What is already built
 
-1. Ядро CRM: клиенты, товары, филиалы, сотрудники, должности, графики, отзывы, поддержка и клиентский портал — 20 модулей backend.
-2. Продажи и деньги: оформление продаж, возвраты, валюты, кассы, способы оплаты и лимиты с повторной проверкой на сервере.
-3. Безопасность по умолчанию: httpOnly cookie-JWT с refresh, Passkeys / WebAuthn и RBAC, где доступ закрыт, пока право не выдано.
-4. Уведомления везде: Web Push (VAPID) в браузере и PWA, нативные уведомления Electron, письма SMTP, SMS и Telegram.
-5. Расширяемость модулями: «Продажи», «Записи», «Зарплата» и «Промо» подключаются к ядру; лицензиями и установками управляют heartbeat и отчёты об установке.
-6. Панель владельца: отдельный backend на Node.js + SQLite — клиенты, лицензии, покупки, каталог, роли, аудит и уведомления об истечении.
-7. Одна кодовая база — три клиента: Web, PWA и Electron, портативная сборка для Windows и установщик для локального или удалённого Linux-сервера.
-8. Стек для продакшена: NestJS 11, Prisma 7 и PostgreSQL в API; React 19, Vite, Tailwind CSS 4, TanStack Query и Zustand на клиенте.
+1. Core CRM: clients, products, branches, staff, positions, schedules, reviews, support and a client portal — 20 backend modules.
+2. Sales & money: checkout, returns, currencies, cash desks, payment methods and limits rechecked on the server.
+3. Security by design: httpOnly cookie JWT with refresh, Passkeys / WebAuthn and deny-by-default RBAC permissions.
+4. Notifications everywhere: Web Push (VAPID) in browser and PWA, native Electron notifications, SMTP email, SMS and Telegram.
+5. Extensible by modules: Sales, Appointments, Payroll and Promo plug into the core, with licenses, heartbeat and install reporting.
+6. Owner control plane: a separate Node.js + SQLite panel for clients, licenses, purchases, catalog, roles, audit and expiry notices.
+7. One codebase, three clients: Web, PWA and Electron, plus a portable Windows build and an installer for local or remote Linux deploys.
+8. Production-minded stack: NestJS 11, Prisma 7 and PostgreSQL on the API; React 19, Vite, Tailwind CSS 4, TanStack Query and Zustand on the client.
 
-[Открыть организацию на GitHub →](https://github.com/enum-crm)
+[Open GitHub organization →](https://github.com/enum-crm)
 
 </details>
